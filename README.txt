@@ -1,4 +1,4 @@
-DANR LAWN MOWER WEBSITE
+NELLY'Z PROPERTY SERVCIES WEBSITE
 =======================
 
 Files:
@@ -16,7 +16,7 @@ PUBLISH / REPLACE ON GITHUB
 4. Keep GitHub Pages set to branch "main" and folder "/ (root)".
 
 IMPORTANT EDITS BEFORE FINAL PUBLIC LAUNCH
-- Sample garden images are illustrative generated stock-style imagery, not photos of Danr's actual completed work.
+- Sample garden images are illustrative generated stock-style imagery, not photos of Nelly'Z actual completed work.
 - Replace these with genuine job photos when available.
 - Confirm the exact services offered and edit services.html if needed.
 - Contact details currently use 0480 118 289 for phone/SMS and WhatsApp.
