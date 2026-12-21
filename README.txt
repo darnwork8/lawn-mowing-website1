@@ -22,3 +22,6 @@ IMPORTANT EDITS BEFORE FINAL PUBLIC LAUNCH
 - Contact details currently use 0480 118 289 for phone/SMS and WhatsApp.
 
 The enquiry form opens a pre-filled WhatsApp message. It does not collect or store customer data on a server.
+
+
+Update: Added hero-background-B.png as a soft, readable background on the Home page hero section. Other page layouts and existing images are retained.
